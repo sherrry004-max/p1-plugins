@@ -1,2 +1,3 @@
 - 2026-11-30: First staff release
 - 2026-11-30: Voice room hover buttons show fully; Blacklist needs its own roles
+- 2026-11-30: Blacklist works in every server; in P1 it still needs a Blacklist role
