@@ -1,3 +1,4 @@
 - 2026-11-30: First staff release
 - 2026-11-30: Voice room hover buttons show fully; Blacklist needs its own roles
 - 2026-11-30: Blacklist works in every server; in P1 it still needs a Blacklist role
+- 2026-12-01: Online logs: P1 logs are shared through logs.shery.cc (connect to Shery in Mod Logs settings)
