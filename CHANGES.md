@@ -4,3 +4,4 @@
 - 2026-12-01: Online logs: P1 logs are shared through logs.shery.cc (connect to Shery in Mod Logs settings)
 - 2026-12-02: Online logs: faster first upload, records kept while away, fewer queue re-uploads, off means off; queue points no longer reset to 0, vote-channel posts kept out of queue chats
 - 2026-12-02: Mod View: summary card, tidier list, exact counts, page fixes
+- 2026-12-02: Queue outcome reason: post to #queue-outcome, shown in Queue History
