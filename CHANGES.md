@@ -2,3 +2,4 @@
 - 2026-11-30: Voice room hover buttons show fully; Blacklist needs its own roles
 - 2026-11-30: Blacklist works in every server; in P1 it still needs a Blacklist role
 - 2026-12-01: Online logs: P1 logs are shared through logs.shery.cc (connect to Shery in Mod Logs settings)
+- 2026-12-02: Online logs: faster first upload, records kept while away, fewer queue re-uploads, off means off; queue points no longer reset to 0, vote-channel posts kept out of queue chats
