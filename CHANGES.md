@@ -5,3 +5,4 @@
 - 2026-12-02: Online logs: faster first upload, records kept while away, fewer queue re-uploads, off means off; queue points no longer reset to 0, vote-channel posts kept out of queue chats
 - 2026-12-02: Mod View: summary card, tidier list, exact counts, page fixes
 - 2026-12-02: Queue outcome reason: post to #queue-outcome, shown in Queue History
+- 2026-12-03: Prison History: evidence from #Discord-Staff with previews and in-card clips
