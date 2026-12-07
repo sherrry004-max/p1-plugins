@@ -6,3 +6,4 @@
 - 2026-12-02: Mod View: summary card, tidier list, exact counts, page fixes
 - 2026-12-02: Queue outcome reason: post to #queue-outcome, shown in Queue History
 - 2026-12-03: Prison History: evidence from #Discord-Staff with previews and in-card clips
+- 2026-12-07: Fixes in Prison History, Mod View and Queue History; smaller file copies (videos over 8 MB not kept, a re-sent file kept once)
