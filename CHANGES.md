@@ -8,3 +8,4 @@
 - 2026-12-03: Prison History: evidence from #Discord-Staff with previews and in-card clips
 - 2026-12-07: Fixes in Prison History, Mod View and Queue History; smaller file copies (videos over 8 MB not kept, a re-sent file kept once)
 - 2026-12-07: Staff report data: outcomes, ticket closes, evidence posts and Support room time go to online logs; Export saves again (Discord refused file names with spaces)
+- 2026-12-08: Owner tools: Daily overview window; Old Queues shows who voted and counts a queue's age from its start
