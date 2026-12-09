@@ -11,3 +11,4 @@
 - 2026-12-08: Owner tools: Daily overview window; Old Queues shows who voted and counts a queue's age from its start
 - 2026-12-08: Prison: evidence is now a file (ملف الدليل) posted to #Discord-Staff before /prison, with paste/drop, several files and the تكت's own files to pick; new reasons تحرش, اساءة, ازعاج; shorter سابقاً line
 - 2026-12-09: Prison History: evidence posts naming several players (USER : @a . @b, or several IDs) now show for every player, not just the first
+- 2026-12-09: Owner tools: Staff report and Recording Health list only Discord Staff and staff added on shery.cc; Staff report redesign (job views, search, sort, Prisons details); Recording Health in English
