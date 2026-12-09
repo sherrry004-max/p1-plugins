@@ -13,3 +13,4 @@
 - 2026-12-09: Prison History: evidence posts naming several players (USER : @a . @b, or several IDs) now show for every player, not just the first
 - 2026-12-09: Owner tools: Staff report and Recording Health list only Discord Staff and staff added on shery.cc; Staff report redesign (job views, search, sort, Prisons details); Recording Health in English
 - 2026-12-09: Owner tools: Staff report and Recording Health fixes (slow shery.cc waits at most 5 s, evidence chip at the 3-day line, English prison reasons, details clear when opening another person)
+- 2026-12-09: Prison: a ticket's clips can be added again (Discord blocked the download); the bot's card no longer shows the #Discord-Staff post under it
