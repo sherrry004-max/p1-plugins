@@ -16,3 +16,4 @@
 - 2026-12-09: Prison: a ticket's clips can be added again (Discord blocked the download); the bot's card no longer shows the #Discord-Staff post under it
 - 2026-12-13: Queue chat: hide-bot switch (key 5) with start/vote/result lines, messages grouped like Discord, team colors on names, Staff tag, replies shown, open in Discord, save file in the same look
 - 2026-12-15: Mod View: labeled cards, image previews, Copy ID
+- 2026-12-16: Shery queues: a queue's start is its Queue# message in its own channel; players Discord hasn't loaded go with no name instead of Unknown user, and are loaded before a send
