@@ -21,3 +21,4 @@
 - 2026-12-17: Queue chat: team voice room chat is recorded and shown as room tabs in P1 Queue and in Queue History cards, with join/leave lines; Save adds the rooms
 - 2026-12-18: Voice logs: a visit card lists the people room by room, so a queue lobby's players no longer look like teammates
 - 2026-12-18: Lighter Discord: recording sessions and queue offenses no longer double at every launch (cleaned up on first start)
+- 2026-12-18: PC / Console label for P1 members (Prison window, ticket card, Queue History, P1 Queue, Mod View); PC and Console checks only for the check role
