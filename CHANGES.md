@@ -20,3 +20,4 @@
 - 2026-12-17: Voice logs: one row per visit with who was in the room, streams and mutes; no more doubled voice rows
 - 2026-12-17: Queue chat: team voice room chat is recorded and shown as room tabs in P1 Queue and in Queue History cards, with join/leave lines; Save adds the rooms
 - 2026-12-18: Voice logs: a visit card lists the people room by room, so a queue lobby's players no longer look like teammates
+- 2026-12-18: Lighter Discord: recording sessions and queue offenses no longer double at every launch (cleaned up on first start)
