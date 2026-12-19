@@ -22,3 +22,4 @@
 - 2026-12-18: Voice logs: a visit card lists the people room by room, so a queue lobby's players no longer look like teammates
 - 2026-12-18: Lighter Discord: recording sessions and queue offenses no longer double at every launch (cleaned up on first start)
 - 2026-12-18: PC / Console label for P1 members (Prison window, ticket card, Queue History, P1 Queue, Mod View); PC and Console checks only for the check role
+- 2026-12-19: Check-up fixes: queue read errors give the reason and skip deleted channels; @mention style no longer lost until restart; Plays on tile not clickable; label hover shows the date; Prison window says when a hand mark wasn't saved; Recording Health lists PCs logs.shery.cc refuses
