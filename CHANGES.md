@@ -26,3 +26,4 @@
 - 2026-12-19: Check-up 2: Prison chip on queues, last queues in the Prison window, fixes for Follow User, confirm window, queue voice checks and counts, faster queue chat
 - 2026-12-27: Voice logs show each queue's real name from that time, with Won/Lost, click a number to open its queue, and a Queues filter
 - 2026-12-27: Prison windows now include the automatic prisons from #log-protection, tagged تلقائي
+- 2026-12-30: Anti-Word prisons from the prison log, ticket card for the new ticket bot, typed player names, left-server tag
